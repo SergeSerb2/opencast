@@ -12,10 +12,10 @@
     "test": "vitest run --passWithNoTests"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261013.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.4",
-    "wrangler": "^4.149.0"
+    "@cloudflare/workers-types": "^5.20261225.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   },
   "repository": {
     "type": "git",
